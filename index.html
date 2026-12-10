@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#06060a">
+<title>Ash Gupta — ashgupta.dev</title>
+<meta name="description" content="Senior embedded & AI software engineer. Projects, blog, experience, and skills — ashgupta.dev">
+<link rel="canonical" href="https://ashgupta.dev">
+<script>
+  (function () {
+    var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var root = document.documentElement;
+    root.classList.add(reduce ? "reduce-motion" : "motion-ok");
+    var supports = false;
+    try {
+      supports = (window.CSS && CSS.supports && (CSS.supports("animation-timeline", "view()") || CSS.supports("animation-timeline: view()"))) || false;
+    } catch (e) {}
+    if (!reduce && supports) root.classList.add("has-scroll-timeline");
+  })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+<div id="scroll-sentinel" aria-hidden="true"></div>
+
+<div class="bg-canvas" aria-hidden="true">
+  <div class="orb-parallax orb-parallax-1"><div class="orb orb-1"></div></div>
+  <div class="orb-parallax orb-parallax-2"><div class="orb orb-2"></div></div>
+  <div class="orb-parallax orb-parallax-3"><div class="orb orb-3"></div></div>
+  <div class="grid-overlay"></div>
+</div>
+
+<header id="header">
+  <nav class="primary" aria-label="Primary">
+    <a href="#top" class="brand">
+      <span class="brand-dot" aria-hidden="true"></span>
+      ashgupta.dev
+    </a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks"></div>
+  </nav>
+</header>
+
+<main id="main" class="wrap" tabindex="-1"></main>
+
+<noscript>
+  <div class="wrap noscript-note">
+    <p>Ash Gupta — senior embedded and AI software engineer.</p>
+    <p><a href="mailto:iam.ash@hotmail.com">iam.ash@hotmail.com</a></p>
+  </div>
+</noscript>
+
+<footer id="footer">
+  <div class="wrap">
+    <span id="footer-meta"></span>
+    <span id="footer-links"></span>
+  </div>
+</footer>
+
+<nav class="rail" id="rail" aria-label="Sections"></nav>
+
+<script src="data/site.js"></script>
+<script src="js/render.js"></script>
+<script src="js/motion.js"></script>
+</body>
+</html>
