@@ -13,7 +13,6 @@
                 placeholder: false to publish it. Optional href
                 turns the card into a link.
    contact      closing call to action
-   popup        welcome dialog. Set enabled: false to turn it off.
    nav          header links. ids must match section ids below.
    ------------------------------------------------------------------ */
 
@@ -240,14 +239,5 @@ window.SITE = {
       { label: "LinkedIn", href: "https://linkedin.com/in/ash-gupta" },
       { label: "Badminton", href: "https://badminton.ashgupta.dev" },
     ],
-  },
-
-  popup: {
-    enabled: true,
-    kicker: "A note for BuildPass",
-    title: "Hello, BuildPass",
-    body: "Thank you for considering me. I'm excited for this opportunity, and I can't wait to show you what I've done so far.",
-    emphasis: "I'm a builder — just like you guys.",
-    button: "Let's explore →",
   },
 };

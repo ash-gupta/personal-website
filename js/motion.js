@@ -14,7 +14,6 @@
   initNav();
   initSpy();
   initProjects();
-  initPopup();
   initProgress();
   initYear();
 
@@ -418,41 +417,6 @@
       }, { rootMargin: "-40% 0px -40% 0px", threshold: [0, 0.25, 0.5, 1] });
       sentinels.querySelectorAll(".story-step").forEach((step) => stepIO.observe(step));
     }
-  }
-
-  function initPopup() {
-    const popup = $("bpPopup");
-    const data = SITE.popup || {};
-    if (!popup || data.enabled === false) return;
-
-    const lockNodes = ["header", "main", "footer", "rail"].map($).filter(Boolean);
-    const closeBtn = $("bpPopupClose");
-    const dismiss = $("bpPopupDismiss");
-
-    function closePopup() {
-      popup.classList.remove("open");
-      popup.setAttribute("aria-hidden", "true");
-      lockNodes.forEach((node) => node.removeAttribute("inert"));
-      document.body.classList.remove("modal-open");
-    }
-
-    function openPopup() {
-      popup.classList.add("open");
-      popup.setAttribute("aria-hidden", "false");
-      lockNodes.forEach((node) => node.setAttribute("inert", ""));
-      document.body.classList.add("modal-open");
-      if (dismiss) dismiss.focus();
-    }
-
-    if (closeBtn) closeBtn.addEventListener("click", closePopup);
-    if (dismiss) dismiss.addEventListener("click", closePopup);
-    popup.addEventListener("click", (event) => {
-      if (event.target === popup) closePopup();
-    });
-    document.addEventListener("keydown", (event) => {
-      if (event.key === "Escape" && popup.classList.contains("open")) closePopup();
-    });
-    window.setTimeout(openPopup, 500);
   }
 
   function initProgress() {

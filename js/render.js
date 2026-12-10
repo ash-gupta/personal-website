@@ -228,26 +228,6 @@
     });
   }
 
-  function renderPopup() {
-    const popup = SITE.popup || {};
-    const root = document.getElementById("bpPopup");
-    if (!root) return;
-    if (popup.enabled === false) {
-      root.hidden = true;
-      return;
-    }
-    const kicker = document.getElementById("bpKicker");
-    const title = document.getElementById("bpPopupTitle");
-    const body = document.getElementById("bpBody");
-    const emphasis = document.getElementById("bpEmphasis");
-    const button = document.getElementById("bpPopupDismiss");
-    if (kicker) kicker.textContent = popup.kicker || "";
-    if (title) title.textContent = popup.title || "";
-    if (body) body.textContent = popup.body || "";
-    if (emphasis) emphasis.textContent = popup.emphasis || "";
-    if (button) button.textContent = popup.button || "Continue";
-  }
-
   renderNav();
   main.append(
     renderHero(),
@@ -258,5 +238,4 @@
     renderContact(),
   );
   renderFooter();
-  renderPopup();
 })();
